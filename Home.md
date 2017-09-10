@@ -5,26 +5,31 @@
 <<GlobalTOC()>>
 
 #Todo
+
 - [] Todo
 
 #Markdown syntax
 
 ##FootNote
+
 [^footnode]
-This is example [^footnote]
+This is example[^footnote]
 
 ##Tag
+
 tags:
   - markdown
   - Language
 
 ##Catagories
+
 catagories:
   - tech
 
 ##Table
+
 |sub1 | sub2 | sub3|
-| ----- | -----:| :-----: |
+|-----|-----:|:-----:|
 | a | \$1000| 5 |
 | b | \$1200| 3 |
 | c | \$1030| 7 |
@@ -48,3 +53,6 @@ Alice->Bob: Hello Bob, how are you?
 Note right of Bob: Bob thinks
 Bob-->Alice: I am good thanks!
 ```
+
+[^footnotes]:
+    > This is Foot Notes
